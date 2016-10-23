@@ -6,16 +6,15 @@ Parameters
 
 Optional parameters and predefined values
 
-> lat = 52.6;
 
-> lon = -1.1;
 
-> zoom = 12;
-
-> minZoom = 4;
-
-> maxZoom = 19;
-
+| parameters    | default values| 
+| ------------- |:-------------:|
+| lat           | 52.6          |
+| lon           | -1.1          | 
+| zoom          | 12            | 
+| minZoom       | 4             | 
+| maxZoom       | 19            | 
 
 ```html
 <leaf-element>
