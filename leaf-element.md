@@ -2,10 +2,7 @@ This is the map element
 
 For the time this component supports only one map per page
 
-Parameters
-
 Optional parameters and predefined values
-
 
 
 | parameters    | default values| 
