@@ -13,7 +13,8 @@ Parameters and predefined values
 OSM example
 ```html
 <leaf-element>
-    <layer-element [slippyLayer]="'http://{s}.tile.osm.org/{z}/{x}/{y}.png'"></layer-element>
+    <layer-element [slippyLayer]="'http://{s}.tile.osm.org/{z}/{x}/{y}.png'">
+</layer-element>
 </leaf-element>
 ```
 
