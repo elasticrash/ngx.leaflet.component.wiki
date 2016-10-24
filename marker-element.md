@@ -9,7 +9,14 @@ parameters and predefined values
 | lon           | -1.1          | 
 
 
+examples
+
 ```html
 <marker-element [lat]=52.65 [lon]=-1.15>
+</marker-element>
+```
+
+```html
+<marker-element [lat]=52.65 [lon]=-1.15 [mouseover]="'marker B'">
 </marker-element>
 ```
