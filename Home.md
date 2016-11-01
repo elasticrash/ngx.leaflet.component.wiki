@@ -1,9 +1,10 @@
 # Angular2.leaflet.component
 
-1/10/2016
+_1/10/2016_
+
 1.1.0 release. There is nothing new in this release except for leaflet-group element. But everything is far more stable than before
 
-22/10/2016
+_22/10/2016_
 
 Bare in mind that I just started developing this and I don't have much time to plan things ahead
 mainly due to not enough free time, so I am making changes as I go
