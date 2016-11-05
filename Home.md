@@ -60,4 +60,6 @@ components and usage
 * [layer-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/layer-element)
 * [marker-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/marker-element)
 * [circle-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/circle-element)
+* [polygon-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/polygon-element)
+* [polyline-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/polyline-element)
 * [leaflet-group](https://github.com/elasticrash/Angular2.leaflet.component/wiki/leaflet-group)
