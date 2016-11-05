@@ -7,7 +7,7 @@ parameters and predefined values
 
 | parameters    | default values| 
 | ------------- |:-------------:|
-| latlngs       | [[52.65, -1.2],[52.645, -1.15], [52.696, -1.155], [52.697, -1.189]]          |
+| latlngs       | ```[[52.65, -1.2],[52.645, -1.15], [52.696, -1.155], [52.697, -1.189]]```          |
 | Options       | leaflet's default| 
 
 
