@@ -56,7 +56,7 @@ import { AppComponent } from './components/app.component';
 Leaflet stylesheet is not included, so you need to add it yourself
 
 components and usage
-* [leaf-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/leaf-element)
+* [leaf-element (map)](https://github.com/elasticrash/Angular2.leaflet.component/wiki/leaf-element-(map))
 * [layer-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/layer-element)
 * [marker-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/marker-element)
 * [circle-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/circle-element)
