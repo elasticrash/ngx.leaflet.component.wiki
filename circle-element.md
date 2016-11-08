@@ -7,7 +7,10 @@ parameters and predefined values
 | ------------- |:-------------:|
 | lat           | 52.6          |
 | lon           | -1.1          | 
-
+| radius        | 20            | 
+| mouseover     |               | 
+| onclick       |               | 
+| Options       | leaflet's default| 
 
 examples
 
