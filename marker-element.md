@@ -8,6 +8,7 @@ parameters and predefined values
 | lat           | 52.6          |
 | lon           | -1.1          | 
 | mouseover     |               | 
+| onclick       |               | 
 
 
 examples
