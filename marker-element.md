@@ -9,6 +9,7 @@ parameters and predefined values
 | lon           | -1.1          | 
 | mouseover     |               | 
 | onclick       |               | 
+| iconUrl       |               | 
 
 
 examples
