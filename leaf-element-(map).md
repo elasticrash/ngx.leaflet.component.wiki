@@ -1,6 +1,6 @@
 This is the map element
 
-For the time this component supports only one map per page
+The element now supports multiple maps per page
 
 Optional parameters and predefined values
 
