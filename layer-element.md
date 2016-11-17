@@ -3,12 +3,12 @@ This is the layer element
 Parameters and predefined values
 
 
-| parameters    | default values| 
-| ------------- |:-------------:|
+| parameters    | default values| description| 
+| ------------- |:-------------:|:-------------:|
 | slippyLayer   |               |
 | wmsLayer      |               | 
-| name          |               | 
-| opacity       | 1             | 
+| name          |               | the name for both wmsLayer and layerControl |
+| opacity       | 1             | the opacity of the layer |
 
 OSM example
 ```html
