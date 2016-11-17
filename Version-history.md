@@ -1,5 +1,12 @@
 From 1.1.0 and onwards I'll keep track of Version History
 
+## 1.1.4
+* Choose whether a layer should be basemap or overlay on layerControl
+* Add names for the layers or groups on the layerControl
+
+## 1.1.3
+* Custom marker icon
+
 ## 1.1.2
 * Multiple maps support
 * mouseover and onclick popup's for marker and all vector elements 
