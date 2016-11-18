@@ -56,3 +56,4 @@ components and usage
 * [polygon-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/polygon-element)
 * [polyline-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/polyline-element)
 * [leaflet-group](https://github.com/elasticrash/Angular2.leaflet.component/wiki/leaflet-group)
+* [popup-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/popup-element)
