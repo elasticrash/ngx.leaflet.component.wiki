@@ -8,7 +8,7 @@ then
 
 on Angular2.leaflet.component project do ```npm link```
 
-on Angular.io.MapViewer.git project do ```npm link angular2.leaflet.component```
+on Angular.io.MapViewer.git project do ```npm link angular2.leaflet.components```
 
 and ```npm start```
 
