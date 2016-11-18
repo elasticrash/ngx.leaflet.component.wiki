@@ -1,4 +1,7 @@
-From 1.1.0 and onwards I'll keep track of Version History
+Version History
+
+## 1.2.0
+* Added popup element 
 
 ## 1.1.4
 * Choose whether a layer should be basemap or overlay on layerControl
