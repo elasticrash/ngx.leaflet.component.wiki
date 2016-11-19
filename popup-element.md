@@ -13,6 +13,6 @@ parameters and predefined values
 examples
 
 ```html
-<popup-element [lat]=52.65 [lon]=-1.30 [content]="'Good Popup'">
+<popup-element [lat]=52.65 [lon]=-1.30 [content]="Good Popup">
 </popup-element>
 ```
