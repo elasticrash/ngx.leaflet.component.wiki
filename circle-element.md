@@ -3,14 +3,14 @@ This is the circle element
 parameters and predefined values
 
 
-| parameters    | default values| 
-| ------------- |:-------------:|
-| lat           | 52.6          |
-| lon           | -1.1          | 
-| radius        | 20            | 
-| mouseover     |               | 
-| onclick       |               | 
-| Options       | leaflet's default| 
+| parameters    |type| default values| 
+| ------------- |:-----|:-------------:|
+| lat           |Input| 52.6          |
+| lon           |Input| -1.1          | 
+| radius        |Input| 20            | 
+| mouseover     |Input|               | 
+| onclick       |Input|               | 
+| Options       |Input| leaflet's default| 
 
 examples
 
