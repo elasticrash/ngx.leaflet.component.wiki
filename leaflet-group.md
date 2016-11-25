@@ -2,10 +2,10 @@ This is the leaflet-group component
 
 Wrap around around any common type elements to create a group
 
-| parameters    | default values| description|
-| ------------- |:-------------:|:-------------:|
-| name          |               | the name for the layercontrol |
-
+| parameters    |type |default values| description|
+| ------------- |:----|:-------------|:-------------|
+| name          |Input|               |the name for the layercontrol |
+| globalId          |Internal|             |  unique Identifier |
 examples
 
 ```html
