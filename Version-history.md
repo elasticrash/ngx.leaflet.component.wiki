@@ -1,5 +1,10 @@
 Version History
 
+## 1.2.1
+* Code was optimised, now everything is much faster
+* Layer Control can now be dynamically updated
+* polyline element now can be dynamically updated (able to create animated elements). Soon more elements will follow.
+
 ## 1.2.0
 * Added popup element 
 
