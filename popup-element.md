@@ -3,11 +3,11 @@ This is the popup element
 parameters and predefined values
 
 
-| parameters    | default values| 
-| ------------- |:-------------:|
-| lat           | 52.6          |
-| lon           | -1.9          | 
-| content       |               | 
+| parameters    |type| default values| description|
+| ------------- |:----|:-------------:|:----------|
+| lat           |Input| 52.6          ||
+| lon           |Input| -1.9          | |
+| content       | Input|              | |
 
 
 examples
