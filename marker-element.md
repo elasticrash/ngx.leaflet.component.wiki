@@ -3,13 +3,13 @@ This is the marker element
 parameters and predefined values
 
 
-| parameters    | default values| 
-| ------------- |:-------------:|
-| lat           | 52.6          |
-| lon           | -1.1          | 
-| mouseover     |               | 
-| onclick       |               | 
-| iconUrl       |               | 
+| parameters    |type| default values| description |
+| ------------- |:---|:-------------:|:------------|
+| lat           |Input| 52.6          ||
+| lon           |Input|-1.1          | |
+| mouseover     |Input|               | |
+| onclick       |Input|               | |
+| iconUrl       | Input|              | |
 
 
 examples
