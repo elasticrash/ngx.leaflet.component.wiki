@@ -5,14 +5,15 @@ The element now supports multiple maps per page
 Optional parameters and predefined values
 
 
-| parameters    | default values| 
-| ------------- |:-------------:|
-| lat           | 52.6          |
-| lon           | -1.1          | 
-| zoom          | 12            | 
-| minZoom       | 4             | 
-| maxZoom       | 19            | 
-| layerControl  | false         | 
+| parameters    |type| default values| description |
+| ------------- |:---|:-------------:|:------------|
+| lat           |Input| 52.6          ||
+| lon           |Input| -1.1          | |
+| zoom          |Input| 12            | |
+| minZoom       |Input| 4             | |
+| maxZoom       |Input| 19            | |
+| layerControl  |Input| false         | |
+| mapElement  |ViewChild|          | |
 
 examples
 
