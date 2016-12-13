@@ -1,5 +1,11 @@
 Version History
 
+## 1.2.2
+* Angular updated to 2.3.0
+* Bug fixes
+* Polygon element now supports holes
+* Polygon element can now be dynamically updated
+
 ## 1.2.1
 * Code was optimised, now everything is much faster
 * Layer Control can now be dynamically updated
