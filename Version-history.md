@@ -1,5 +1,8 @@
 Version History
 
+## 1.2.3
+* Fixed a bug that didn't allow the usage of polygons in a multiple map per page set up
+
 ## 1.2.2
 * Angular updated to 2.3.0
 * Bug fixes
