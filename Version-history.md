@@ -3,6 +3,7 @@ Version History
 ## 1.2.4
 * ImageOverlay support
 * GeoJson Layer support
+* CRS support for different coordinate systems (Proj4Leaflet is not working for leaflet 1.0.x though you need to write your own custom projection, I am working on an example)
 * Fixed a bug that didn't display a wms layer when set as basemap
 * Stopped using typings, switched to @types
 * Unit testing for more stable releases
