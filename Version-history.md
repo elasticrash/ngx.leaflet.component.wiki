@@ -1,5 +1,13 @@
 Version History
 
+## 1.2.4
+* ImageOverlay support
+* GeoJson Layer support
+* Fixed a bug that didn't display a wms layer when set as basemap
+* Stopped using typings, switched to @types
+* Unit testing for more stable releases
+* Upgraded to typescript 2.14 and Angular 2.41
+
 ## 1.2.3
 * Fixed a bug that didn't allow the usage of polygons in a multiple map per page set up
 
