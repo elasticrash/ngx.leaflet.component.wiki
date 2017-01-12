@@ -1,5 +1,10 @@
 Version History
 
+## 1.2.5
+* Scale, Zoom and Attribution are different components
+* Coverage reports for tests
+* Improved Webpack support
+
 ## 1.2.4
 * ImageOverlay support
 * GeoJson Layer support
