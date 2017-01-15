@@ -1,5 +1,10 @@
 Version History
 
+##1.2.6
+* Bug fixes
+* Layers have attributions 
+* Map has optional maxBounds
+
 ## 1.2.5
 * Scale, Zoom and Attribution are different components
 * Coverage reports for tests
