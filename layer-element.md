@@ -9,6 +9,8 @@ Parameters and predefined values
 | wmsLayer      |Input|               | 
 | name          |Input|               | the name for both wmsLayer and layerControl |
 | opacity       |Input| 1             | the opacity of the layer |
+| type       |Input| 1             |either overlay or basemap |
+| attribution       |Input| 1             |adds attribution text for that layer on the existing attribution-control |
 
 OSM example
 ```html
