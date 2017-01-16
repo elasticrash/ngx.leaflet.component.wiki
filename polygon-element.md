@@ -13,7 +13,7 @@ parameters and predefined values
 | Options       |Input| leaflet's default| |
 | polygon       |Internal| | used for element updates|
 | originalObject       |Internal| |used for element updates |
-| globalId       |Internal|| identifier|
+| globalId       |Internal|| Unique Identifier|
 
 
 examples 
