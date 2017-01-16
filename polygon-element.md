@@ -11,7 +11,9 @@ parameters and predefined values
 | mouseover     |Input|               | |
 | onclick       |Input|               | |
 | Options       |Input| leaflet's default| |
-
+| polygon       |Internal| | used for element updates|
+| originalObject       |Internal| |used for element updates |
+| globalId       |Internal|| identifier|
 
 
 examples 
