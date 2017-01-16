@@ -50,6 +50,10 @@ Leaflet stylesheet is not included, so you need to add it yourself
 
 components and usage
 * [leaf-element (map)](https://github.com/elasticrash/Angular2.leaflet.component/wiki/leaf-element-(map))
+* [attribution-control](https://github.com/elasticrash/Angular2.leaflet.component/wiki/attribution-control)
+* [scale-control](https://github.com/elasticrash/Angular2.leaflet.component/wiki/scale-control)
+* [zoom-control](https://github.com/elasticrash/Angular2.leaflet.component/wiki/zoom-control)
+
 * [layer-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/layer-element)
 * [marker-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/marker-element)
 * [circle-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/circle-element)
