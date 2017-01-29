@@ -1,5 +1,11 @@
 Version History
 
+##1.3.0
+* Polyline, Polygon, Circle and Marker now implement an ng-content pop up strategy
+* Increased Webpack compatibility (seems to work fine now)
+* Marker layer is no longer slow (it should work fine even with nearly 1000 markers)
+* Bug fixes
+
 ##1.2.6
 * Bug fixes
 * Layers have attributions 
