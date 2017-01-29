@@ -15,7 +15,7 @@ parameters and predefined values
 | originalObject       |Internal| |used for element updates |
 | globalId       |Internal|| Unique Identifier|
 
-
+circle-element implements the following [pattern](https://github.com/elasticrash/Angular2.leaflet.component/wiki/ng-content-for-popups-in-elements) for popup content 
 examples 
 
 ```html
