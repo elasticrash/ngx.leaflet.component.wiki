@@ -12,11 +12,14 @@ parameters and predefined values
 | onclick       |Input|               | |
 | Options       |Input| leaflet's default| | 
 
+circle-element implements the following pattern for popup content [re](https://github.com/elasticrash/Angular2.leaflet.component/wiki/ng-content-for-popups-in-elements)
+
 examples
 
 with lat lon and default [options](http://leafletjs.com/reference-1.0.0.html#path) inherited from path
 ```html
 <circle-element [lat]=52.65 [lon]=-1.15>
+popup text
 </circle-element>
 ```
 with lat lon and overriden color property from the default [options](http://leafletjs.com/reference-1.0.0.html#path) inherited from path
