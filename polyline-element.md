@@ -14,7 +14,7 @@ parameters and predefined values
 | originalObject       |Internal| | |
 | globalId       |Internal| | Unique Identifier|
 
-
+this element implements the following [pattern](https://github.com/elasticrash/Angular2.leaflet.component/wiki/ng-content-for-popups-in-elements) for popup content 
 
 fill from Options is always false
 
