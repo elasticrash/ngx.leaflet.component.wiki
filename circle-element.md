@@ -12,7 +12,8 @@ parameters and predefined values
 | onclick       |Input|               | |
 | Options       |Input| leaflet's default| | 
 
-circle-element implements the following [pattern](https://github.com/elasticrash/Angular2.leaflet.component/wiki/ng-content-for-popups-in-elements) for popup content 
+
+this element implements the following [pattern](https://github.com/elasticrash/Angular2.leaflet.component/wiki/ng-content-for-popups-in-elements) for popup content 
 
 examples
 
