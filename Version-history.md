@@ -1,5 +1,10 @@
 Version History
 
+##1.3.1
+* Angular updated to 2.4.7
+* Circle Marker Element Added
+* Bug fixes
+
 ##1.3.0
 * Polyline, Polygon, Circle and Marker now implement an ng-content pop up strategy
 * Increased Webpack compatibility (seems to work fine now)
