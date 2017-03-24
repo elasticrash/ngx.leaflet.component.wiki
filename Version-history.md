@@ -3,7 +3,7 @@ Version History
 ## 1.3.2
 * Angular updated to version 4.0.0
 * Project was renamed to ngx.leaflet.components (for obvious reasons) and previous one got deprecated
-* Coordinates now are automatically get re-projected, except for (wgs84 and 3857) so when using a custom crs, you need to pass, on the components, the coordinates associated with that particular crs. Auto projecting back to wgs84 works on all components except ImageOverlay.
+* Coordinates now are automatically get re-projected, except for (wgs84 and 3857) so when using a custom crs, you need to pass, on the components, the coordinates associated with that particular crs. Automatic reprojection to wgs84 works on all components except ImageOverlay.
 * Bug Fixes
 * Components now accept x,y as inputs as well as lat lngs
 
