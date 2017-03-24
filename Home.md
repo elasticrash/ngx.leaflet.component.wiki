@@ -1,14 +1,14 @@
-# Angular2.leaflet.component
+# ngx.leaflet.component
 
 in SystemJs use the following configuration
 
 ```javascript
     transpiler: 'typescript',
     map: {
-        'angular2.leaflet.components': 'npm:angular2.leaflet.components',
+        'ngx.leaflet.components': 'ngx.leaflet.components',
     },
     packages: {
-              'angular2.leaflet.components': {
+              'ngx.leaflet.components': {
         main: './index',
         defaultExtension: 'js',
         meta: {
@@ -34,8 +34,8 @@ I haven't tested it with other transpilers save for typescript, thats why I am i
 then on you app module include this
 
 ```javascript
-import { CandTLeafletComponent  } from 'angular2.leaflet.components';
-import { CandTLeafletService } from 'angular2.leaflet.components';
+import { CandTLeafletComponent  } from 'ngx.leaflet.components';
+import { CandTLeafletService } from 'ngx.leaflet.components';
 import { AppComponent } from './components/app.component';
 
 @NgModule({
@@ -49,15 +49,15 @@ import { AppComponent } from './components/app.component';
 Leaflet stylesheet is not included, so you need to add it yourself
 
 components and usage
-* [leaf-element (map)](https://github.com/elasticrash/Angular2.leaflet.component/wiki/leaf-element-(map))
-* [attribution-control](https://github.com/elasticrash/Angular2.leaflet.component/wiki/attribution-control)
-* [scale-control](https://github.com/elasticrash/Angular2.leaflet.component/wiki/scale-control)
-* [zoom-control](https://github.com/elasticrash/Angular2.leaflet.component/wiki/zoom-control)
-* [layer-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/layer-element)
-* [marker-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/marker-element)
-* [circle-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/circle-element)
-* [circle-marker-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/circle-marker-element)
-* [polygon-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/polygon-element)
-* [polyline-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/polyline-element)
-* [leaflet-group](https://github.com/elasticrash/Angular2.leaflet.component/wiki/leaflet-group)
-* [popup-element](https://github.com/elasticrash/Angular2.leaflet.component/wiki/popup-element)
+* [leaf-element (map)](https://github.com/elasticrash/ngx.leaflet.component/wiki/leaf-element-(map))
+* [attribution-control](https://github.com/elasticrash/ngx.leaflet.component/wiki/attribution-control)
+* [scale-control](https://github.com/elasticrash/ngx.leaflet.component/wiki/scale-control)
+* [zoom-control](https://github.com/elasticrash/ngx.leaflet.component/wiki/zoom-control)
+* [layer-element](https://github.com/elasticrash/ngx.leaflet.component/wiki/layer-element)
+* [marker-element](https://github.com/elasticrash/ngx.leaflet.component/wiki/marker-element)
+* [circle-element](https://github.com/elasticrash/ngx.leaflet.component/wiki/circle-element)
+* [circle-marker-element](https://github.com/elasticrash/ngx.leaflet.component/wiki/circle-marker-element)
+* [polygon-element](https://github.com/elasticrash/ngx.leaflet.component/wiki/polygon-element)
+* [polyline-element](https://github.com/elasticrash/ngx.leaflet.component/wiki/polyline-element)
+* [leaflet-group](https://github.com/elasticrash/ngx.leaflet.component/wiki/leaflet-group)
+* [popup-element](https://github.com/elasticrash/ngx.leaflet.component/wiki/popup-element)
