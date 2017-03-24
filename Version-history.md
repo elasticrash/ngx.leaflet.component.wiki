@@ -1,24 +1,24 @@
 Version History
 
-##1.3.2
+## 1.3.2
 * Angular updated to version 4.0.0
 * Project was renamed to ngx.leaflet.components (for obvious reasons) and previous one got deprecated
 * Coordinates now are automatically get re-projected, except for (wgs84 and 3857) so when using a custom crs, you need to pass, on the components, the coordinates associated with that particular crs. Auto projecting back to wgs84 works on all components except ImageOverlay.
 * Bug Fixes
 * Components now accept x,y as inputs as well as lat lngs
 
-##1.3.1
+## 1.3.1
 * Angular updated to 2.4.7
 * Circle Marker Element Added
 * Bug fixes
 
-##1.3.0
+## 1.3.0
 * Polyline, Polygon, Circle and Marker now implement an ng-content pop up strategy
 * Increased Webpack compatibility (seems to work fine now)
 * Marker layer is no longer slow (it should work fine even with nearly 1000 markers)
 * Bug fixes
 
-##1.2.6
+## 1.2.6
 * Bug fixes
 * Layers have attributions 
 * Map has optional maxBounds
