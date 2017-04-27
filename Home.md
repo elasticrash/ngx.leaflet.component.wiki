@@ -48,7 +48,7 @@ import { AppComponent } from './components/app.component';
 
 Leaflet stylesheet is not included, so you need to add it yourself
 
-Some basic documentation can be found both in the correct wiki and the following link
+Some basic documentation can be found both in the current wiki and the following link
 * [documentation](https://elasticrash.github.io/Angular.io.MapViewer/documentation/)
 
 components and usage
