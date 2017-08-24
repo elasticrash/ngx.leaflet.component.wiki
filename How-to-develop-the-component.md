@@ -19,7 +19,3 @@ info
 The obvious things that I am not stating is that you need the following
 
 typescript ```npm install -g typescript```
-
-the typescript compiler ```npm install -g tsc``` 
-
-and the typings ```npm install typings``` 
