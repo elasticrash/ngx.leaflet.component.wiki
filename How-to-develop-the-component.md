@@ -2,7 +2,7 @@ git clone https://github.com/elasticrash/Angular.io.MapViewer.git
 
 git clone https://github.com/elasticrash/Angular2.leaflet.component.git
 
-```npm install`` on both of them
+```npm install``` on both of them
 
 then
 
