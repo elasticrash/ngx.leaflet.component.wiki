@@ -6,7 +6,7 @@ git clone https://github.com/elasticrash/Angular2.leaflet.component.git
 
 then
 
-on Angular2.leaflet.component project do ```npm link```
+on ngx.leaflet.component project do ```npm link```
 
 on Angular.io.MapViewer.git project do ```npm link ngx.leaflet.components```
 
